@@ -41,7 +41,7 @@ The system follows a **two-stage pipeline**:
 - Annotated using **Roboflow**
 - Custom dataset with product label images
 
- Dataset link:  
+ Working Project link:  
 👉 https://universe.roboflow.com/coolstuff-rfnc5/expiry-date-detection-i3bav
 
 ---
